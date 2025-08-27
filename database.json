@@ -1,0 +1,163 @@
+{
+	"animals": [
+		{
+			"id": 1,
+			"name": "Doodles",
+			"breed": "Poodle",
+			"customerId": 1,
+			"locationId": 2
+		},
+		{
+			"id": 2,
+			"name": "Max",
+			"breed": "Golden Retriever",
+			"customerId": 2,
+			"locationId": 1
+		},
+		{
+			"id": 3,
+			"name": "Bella",
+			"breed": "French Bulldog",
+			"customerId": 3,
+			"locationId": 2
+		},
+		{
+			"id": 4,
+			"name": "Charlie",
+			"breed": "Labrador Mix",
+			"customerId": 4,
+			"locationId": 1
+		},
+		{
+			"id": 5,
+			"name": "Luna",
+			"breed": "Border Collie",
+			"customerId": 5,
+			"locationId": 2
+		},
+		{
+			"id": 6,
+			"name": "Rocky",
+			"breed": "German Shepherd",
+			"customerId": 6,
+			"locationId": 1
+		},
+		{
+			"id": 7,
+			"name": "Daisy",
+			"breed": "Beagle",
+			"customerId": 7,
+			"locationId": 2
+		},
+		{
+			"id": 8,
+			"name": "Cooper",
+			"breed": "Australian Shepherd",
+			"customerId": 8,
+			"locationId": 1
+		},
+		{
+			"id": 9,
+			"name": "Milo",
+			"breed": "Shih Tzu",
+			"customerId": 9,
+			"locationId": 2
+		},
+		{
+			"id": 10,
+			"name": "Sadie",
+			"breed": "Boxer",
+			"customerId": 10,
+			"locationId": 1
+		},
+		{
+			"id": 11,
+			"name": "Tucker",
+			"breed": "Cocker Spaniel",
+			"customerId": 11,
+			"locationId": 2
+		},
+		{
+			"id": 12,
+			"name": "Zoe",
+			"breed": "Husky",
+			"customerId": 12,
+			"locationId": 1
+		}
+	],
+	"customers": [
+		{
+			"id": 1,
+			"name": "Hannah Hall",
+			"address": "7002 Chestnut Ct"
+		},
+		{
+			"id": 2,
+			"name": "Michael Johnson",
+			"address": "1425 Music Valley Dr"
+		},
+		{
+			"id": 3,
+			"name": "Sarah Williams",
+			"address": "3801 Hillsboro Pike"
+		},
+		{
+			"id": 4,
+			"name": "David Brown",
+			"address": "2200 Charlotte Ave"
+		},
+		{
+			"id": 5,
+			"name": "Emily Davis",
+			"address": "1500 Broadway"
+		},
+		{
+			"id": 6,
+			"name": "James Wilson",
+			"address": "4505 Harding Pike"
+		},
+		{
+			"id": 7,
+			"name": "Ashley Miller",
+			"address": "1010 16th Ave S"
+		},
+		{
+			"id": 8,
+			"name": "Christopher Moore",
+			"address": "2025 West End Ave"
+		},
+		{
+			"id": 9,
+			"name": "Jessica Taylor",
+			"address": "1800 Division St"
+		},
+		{
+			"id": 10,
+			"name": "Matthew Anderson",
+			"address": "3000 Belmont Blvd"
+		},
+		{
+			"id": 11,
+			"name": "Amanda Thomas",
+			"address": "1200 Villa Pl"
+		},
+		{
+			"id": 12,
+			"name": "Ryan Jackson",
+			"address": "2400 Music Valley Dr"
+		}
+	],
+	"employees": [],
+	"locations": [
+		{
+			"id": 1,
+			"name": "Nashville North",
+			"address": "8422 Johnson Pike"
+		},
+		{
+			"id": 2,
+			"name": "Nashville South",
+			"address": "209 Emory Drive"
+		}
+	]
+}
