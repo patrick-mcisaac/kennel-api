@@ -147,7 +147,28 @@
 			"address": "2400 Music Valley Dr"
 		}
 	],
-	"employees": [],
+	"employees": [
+		{
+			"id": 1,
+			"name": "Jeremy Bakker",
+			"locationId": 2
+		},
+		{
+			"id": 2,
+			"name": "Sarah Chen",
+			"locationId": 1
+		},
+		{
+			"id": 3,
+			"name": "Michael Rodriguez",
+			"locationId": 1
+		},
+		{
+			"id": 4,
+			"name": "Emma Thompson",
+			"locationId": 2
+		}
+	],
 	"locations": [
 		{
 			"id": 1,
