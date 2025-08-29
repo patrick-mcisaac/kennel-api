@@ -11,7 +11,7 @@
 			"id": 2,
 			"name": "Max",
 			"breed": "Golden Retriever",
-			"customerId": 2,
+			"customerId": 11,
 			"locationId": 1
 		},
 		{
@@ -25,8 +25,8 @@
 			"id": 4,
 			"name": "Charlie",
 			"breed": "Labrador Mix",
-			"customerId": 4,
-			"locationId": 1
+			"customerId": 14,
+			"locationId": 3
 		},
 		{
 			"id": 5,
@@ -39,7 +39,7 @@
 			"id": 6,
 			"name": "Rocky",
 			"breed": "German Shepherd",
-			"customerId": 6,
+			"customerId": 13,
 			"locationId": 1
 		},
 		{
@@ -83,6 +83,13 @@
 			"breed": "Husky",
 			"customerId": 12,
 			"locationId": 1
+		},
+		{
+			"name": "Steve",
+			"breed": "Doggo",
+			"locationId": 1,
+			"customerId": 13,
+			"id": 13
 		}
 	],
 	"customers": [
@@ -145,6 +152,16 @@
 			"id": 12,
 			"name": "Ryan Jackson",
 			"address": "2400 Music Valley Dr"
+		},
+		{
+			"name": "Steve John",
+			"address": "1234 Levin Street",
+			"id": 13
+		},
+		{
+			"name": "Steve Jobs",
+			"address": "111 maple street",
+			"id": 14
 		}
 	],
 	"employees": [
@@ -167,6 +184,11 @@
 			"id": 4,
 			"name": "Emma Thompson",
 			"locationId": 2
+		},
+		{
+			"name": "Steven Jones",
+			"locationId": 2,
+			"id": 5
 		}
 	],
 	"locations": [
@@ -179,6 +201,11 @@
 			"id": 2,
 			"name": "Nashville South",
 			"address": "209 Emory Drive"
+		},
+		{
+			"name": "East Nashville",
+			"address": "1233 Galatin Pike",
+			"id": 3
 		}
 	]
 }
